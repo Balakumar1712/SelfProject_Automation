@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests">
+ <parameter name="UserName" value="Bala"></parameter>
+  <parameter name="Password" value="Qwerty@12"></parameter>
+  <parameter name="ConfrimPassword" value="Qwerty@12"></parameter>
+  <test thread-count="5" name="ChromeBrowser">
+ 	<parameter name="browser" value="Chrome"></parameter>
+    <classes>
+      <class name="AutomationPratice"/>
+    </classes>
+  </test> <!-- Test -->
+   <test thread-count="5" name="FirefoxBrowser">
+ 	<parameter name="browser" value="Edge"></parameter>
+    <classes>
+      <class name="AutomationPratice"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+

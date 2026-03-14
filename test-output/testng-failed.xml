@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="FirefoxTest(failed)">
+    <parameter name="osVersion" value="Windows 11"/>
+    <parameter name="browserVersion" value="148"/>
+    <parameter name="browserName" value="Firefox"/>
+    <classes>
+      <class name="LamdaTestDemo.LamdaTestParallelEx">
+        <methods>
+          <include name="LoginTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- LamdaTestDemo.LamdaTestParallelEx -->
+    </classes>
+  </test> <!-- FirefoxTest(failed) -->
+  <test thread-count="5" parallel="tests" name="ChromeTest(failed)">
+    <parameter name="osVersion" value="Windows 11"/>
+    <parameter name="browserVersion" value="146"/>
+    <parameter name="browserName" value="Chrome"/>
+    <classes>
+      <class name="LamdaTestDemo.LamdaTestParallelEx">
+        <methods>
+          <include name="LoginTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- LamdaTestDemo.LamdaTestParallelEx -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+  <test thread-count="5" parallel="tests" name="EdgeTest(failed)">
+    <parameter name="osVersion" value="Windows 11"/>
+    <parameter name="browserVersion" value="145"/>
+    <parameter name="browserName" value="Edge"/>
+    <classes>
+      <class name="LamdaTestDemo.LamdaTestParallelEx">
+        <methods>
+          <include name="LoginTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- LamdaTestDemo.LamdaTestParallelEx -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
